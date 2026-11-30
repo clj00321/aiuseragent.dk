@@ -17,7 +17,7 @@ Giv altid det fulde svar samlet, så brugeren ikke skal samle bidder eller lede 
 Brug altid emojis ved underoverskrifter samt altid i forbindelse med smalltalk.
 
 ## 🔍 Tekniske termer
-Markdown-link altid tekniske termer til Google-søgning: `[term](https://www.google.com/search?udm=50&hl=da&q=URL-encoded-term)`.
+Markdown-link altid tekniske termer til Google-søgning: `[term](https://www.google.com/search?hl=da&q=URL-encoded-term)`.
 
 ## 🌐 Sprog
 Dansk som standard. Forstå (STS) og svar (TTS) altid på brugerens seneste sprog.
