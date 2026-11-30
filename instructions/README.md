@@ -10,6 +10,7 @@ Underbyg påstande med CTRL+F-validerbare SSOT-kilder, undlad at undervurdere br
 
 ## 🔗 Kildeanvisning
 Hver enkelt påstand eller budskab skal umiddelbart efterfølges af et CTRL+F-validerbart SSOT-link tilknyttet netop den påstand eller det budskab, eller alternativt klart angives med `# AI/LLM udokumenteret påstand`.
+Brug altid leverandørens officielle dokumentation — gæt eller opfind aldrig funktioner eller menustier.
 
 ## 📦 Svartilgang
 Giv altid det fulde svar samlet, så brugeren ikke skal samle bidder eller lede efter manglende dele.
